@@ -138,7 +138,7 @@ Through this project, I gained practical knowledge of:
 
 B.Tech CSE (AI & ML) Student
 
-GitHub: [Add Your GitHub Profile Link]
+GitHub: [https://github.com/ayan8927]
 
 ## 🔗 Project Repository
 
