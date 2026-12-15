@@ -142,6 +142,6 @@ GitHub: [Add Your GitHub Profile Link]
 
 ## 🔗 Project Repository
 
-Real Estate Price Prediction System – GitHub
+https://github.com/ayan8927/real_estate_price_prerdiction
 
 ⭐ If you find this project interesting, feel free to explore the repository!
