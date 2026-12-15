@@ -1,0 +1,224 @@
+/* =========================================
+   REAL ESTATE PRICE PREDICTION SYSTEM
+   ========================================= */
+
+.stApp {
+    background: linear-gradient(
+        135deg,
+        #f8fbff 0%,
+        #eef5ff 50%,
+        #f8f5ff 100%
+    );
+}
+
+.block-container {
+    max-width: 1400px;
+    padding-top: 2rem;
+    padding-bottom: 3rem;
+}
+
+
+/* =========================================
+   SIDEBAR
+   ========================================= */
+
+section[data-testid="stSidebar"] {
+    background: #ffffff !important;
+    border-right: 1px solid #e5e7eb;
+}
+
+section[data-testid="stSidebar"] * {
+    color: #1e293b !important;
+}
+
+/* Sidebar title */
+section[data-testid="stSidebar"] h1,
+section[data-testid="stSidebar"] h2,
+section[data-testid="stSidebar"] h3 {
+    color: #172033 !important;
+}
+
+/* Sidebar caption */
+section[data-testid="stSidebar"] .stCaption,
+section[data-testid="stSidebar"] small {
+    color: #64748b !important;
+}
+
+/* Sidebar radio */
+section[data-testid="stSidebar"] label {
+    color: #1e293b !important;
+    font-weight: 600 !important;
+}
+
+section[data-testid="stSidebar"] label:hover {
+    color: #2563eb !important;
+}
+
+
+/* =========================================
+   MAIN TEXT
+   ========================================= */
+
+h1,
+h2,
+h3,
+h4,
+p,
+span,
+label {
+    color: #172033;
+}
+
+h1 {
+    font-weight: 800 !important;
+}
+
+h2 {
+    font-weight: 750 !important;
+}
+
+h3 {
+    font-weight: 700 !important;
+}
+
+
+/* =========================================
+   BUTTON
+   ========================================= */
+
+.stButton > button {
+    width: 100%;
+
+    height: 52px;
+
+    border-radius: 14px;
+
+    border: none;
+
+    background: linear-gradient(
+        135deg,
+        #2563eb,
+        #7c3aed
+    ) !important;
+
+    color: white !important;
+
+    font-size: 15px;
+
+    font-weight: 700;
+
+    transition: 0.2s ease;
+}
+
+.stButton > button p {
+    color: white !important;
+}
+
+.stButton > button:hover {
+    transform: translateY(-2px);
+
+    box-shadow:
+        0 10px 25px rgba(37, 99, 235, 0.25);
+}
+
+
+/* =========================================
+   INPUT BOX
+   ========================================= */
+
+div[data-baseweb="select"] > div {
+    background: white !important;
+
+    border: 1px solid #dbe2ec !important;
+
+    border-radius: 12px !important;
+}
+
+div[data-baseweb="select"] span {
+    color: #172033 !important;
+}
+
+div[data-testid="stNumberInput"] input {
+    background: white !important;
+
+    color: #172033 !important;
+
+    border-radius: 12px !important;
+
+    border: 1px solid #dbe2ec !important;
+}
+
+
+/* =========================================
+   METRIC
+   ========================================= */
+
+div[data-testid="stMetric"] {
+    background: white;
+
+    padding: 18px;
+
+    border-radius: 16px;
+
+    border: 1px solid #e5e7eb;
+
+    box-shadow:
+        0 6px 20px rgba(15, 23, 42, 0.06);
+}
+
+div[data-testid="stMetricLabel"] {
+    color: #64748b !important;
+}
+
+div[data-testid="stMetricValue"] {
+    color: #172033 !important;
+}
+
+
+/* =========================================
+   INFO / SUCCESS / WARNING
+   ========================================= */
+
+div[data-testid="stAlert"] {
+    border-radius: 16px;
+}
+
+
+/* =========================================
+   DATAFRAME
+   ========================================= */
+
+div[data-testid="stDataFrame"] {
+    border-radius: 14px;
+
+    overflow: hidden;
+
+    border: 1px solid #e5e7eb;
+}
+
+
+/* =========================================
+   DIVIDER
+   ========================================= */
+
+hr {
+    border-color: #e2e8f0 !important;
+}
+
+
+/* =========================================
+   MOBILE
+   ========================================= */
+
+@media (max-width: 768px) {
+
+    .block-container {
+        padding-left: 1rem;
+        padding-right: 1rem;
+    }
+
+    h1 {
+        font-size: 30px !important;
+    }
+
+}
